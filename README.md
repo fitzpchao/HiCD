@@ -1,10 +1,12 @@
+
+
 # HiCD
  *[HiCD: Change Detection towards Bitemporal Quality Difference via Hierarchical Correlation Distillation](https://arxiv.org/abs/2401.10752)，TGRS，2024*
 
 
 ## Todo list
 - [ ] To release code
-- [x] Relase data on huggingface
+- [x] Release data on huggingface
 
 ## Contents
 - [Install](#install)
